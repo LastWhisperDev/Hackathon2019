@@ -14,7 +14,7 @@
     "chai": "^4.2.0",
     "koa": "^2.8.1",
     "mocha": "^6.2.0",
-    "mochawesome": "^4.1.0",
+    "mochawesome": "^7.1.4",
     "nightmare": "^3.0.2"
   }
 }
